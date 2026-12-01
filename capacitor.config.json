@@ -1,0 +1,9 @@
+{
+  "appId": "com.putxzmassager.apk",
+  "appName": "Putxz Massager",
+  "webDir": "www",
+  "server": {
+    "url": "https://putxz-chat-app.vercel.app/",
+    "cleartext": true
+  }
+}
