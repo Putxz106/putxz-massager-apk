@@ -4,6 +4,17 @@
   "webDir": "www",
   "server": {
     "url": "https://putxz-chat-app.vercel.app/",
-    "cleartext": true
+    "cleartext": true,
+    "allowNavigation": [
+      "putxz-chat-app.vercel.app",
+      "*.vercel.app",
+      "*.supabase.co"
+    ]
+  },
+  "plugins": {
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_icon_config_sample",
+      "iconColor": "#7c4dff"
+    }
   }
 }
